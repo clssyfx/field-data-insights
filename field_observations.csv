@@ -1,0 +1,7 @@
+field_id,crop,soil_moisture_pct,rainfall_mm
+F001,Rice,22,12
+F002,Maize,35,8
+F003,Wheat,18,4
+F004,Cotton,41,16
+F005,Groundnut,29,10
+F006,Rice,24,6
