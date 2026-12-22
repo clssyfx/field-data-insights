@@ -63,6 +63,3 @@ field-data-insights/
 - Expose summaries through a REST API using FastAPI.
 - Add charts and richer data validation.
 - Work with a properly sourced, documented public agricultural dataset.
-
-## Important
-This is an independent educational project. It is not affiliated with or endorsed by Satyukt Analytics.
